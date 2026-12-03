@@ -138,27 +138,18 @@ POST
 
 Complete the serving customer
 
-Application Screenshots
+## Application Screenshots
 
-1. Customer Portal
+### 1. Customer Portal
+![Customer Portal](./screenshots/customer-portal.png)
 
-Users can enter their name and join the queue digitally.
+### 2. Digital Ticket
+![Digital Ticket](./screenshots/digital-ticket.png)
 
-
-
-2. Digital Ticket
-
-Customers receive a digital ticket displaying their token number, queue position, and estimated waiting time.
-
+### 3. Admin Dashboard
+![Admin Dashboard](./screenshots/admin-dashboard.png)
 
 
-3. Admin Dashboard
-
-Administrators can monitor queue statistics, call the next customer, skip customers, and complete services.
-
-
-
-Getting Started – Run Locally
 
 Prerequisites
 
