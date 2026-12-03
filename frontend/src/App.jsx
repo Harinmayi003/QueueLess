@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import "./App.css";
 
-const API = "http://localhost:8081/api/queue";
+const API = `${import.meta.env.VITE_API_URL}/api/queue`;
 
 function App() {
   const [page, setPage] = useState("customer");
