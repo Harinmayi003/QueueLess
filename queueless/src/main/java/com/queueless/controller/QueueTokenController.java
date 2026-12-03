@@ -8,7 +8,10 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/queue")
-@CrossOrigin(origins = "http://localhost:5173")
+@CrossOrigin(origins = {
+    "http://localhost:5173",
+    "https://queueless-qdmnwbrnh-harinmayi003.vercel.app"
+})
 public class QueueTokenController {
 
     private final QueueTokenService queueTokenService;
